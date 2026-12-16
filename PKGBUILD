@@ -3,11 +3,11 @@
 # Nema Desktop
 
 pkgname=nema-desktop
-pkgver=1.0.0
+pkgver=0.0.1
 pkgrel=1
 pkgdesc="Nema Desktop Environment"
 arch=('any')
-url="https://github.com/nema-desktop"
+url="https://github.com/nema-desktop/nema-desktop"
 license=('GPL-3.0-or-later')
 
 depends=(
