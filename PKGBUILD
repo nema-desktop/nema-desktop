@@ -1,6 +1,10 @@
-
-# Maintainer: Saeed Badreldin
-# Nema Desktop
+# Helwan Linux Distro Product
+# Maintainer        : Saeed Badreldin
+# Project Name      : Nema Desktop
+# Project Repsitory : https://github.com/nema-desktop
+# Distro Repsitory  : https://github.com/helwan-linux
+# Website           : https://helwan-linux.github.io/helwanlinux/
+# E-mail            : helwanlinux@gmail.com
 
 pkgname=nema
 pkgver=0.0.1
