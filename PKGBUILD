@@ -2,7 +2,7 @@
 # Maintainer: Saeed Badreldin
 # Nema Desktop
 
-pkgname=nema-desktop
+pkgname=nema
 pkgver=0.0.1
 pkgrel=1
 pkgdesc="Nema Desktop Environment"
@@ -21,9 +21,9 @@ depends=(
 )
 
 package() {
-    install -d "$pkgdir/usr/share/doc/nema-desktop"
+    install -d "$pkgdir/usr/share/doc/nema"
 
-    cat > "$pkgdir/usr/share/doc/nema-desktop/README" <<'EOF'
+    cat > "$pkgdir/usr/share/doc/nema/README" <<'EOF'
 Nema Desktop
 
 Complete Nema desktop environment.
